@@ -1,0 +1,7 @@
+{
+  "name": "malibu-ai/symfony",
+  "description": "Symfony AI bundle for Malibu",
+  "license": "MIT",
+  "require": { "php": ">=8.1" },
+  "autoload": { "psr-4": { "MalibuSymfony\\": "src/" } }
+}
